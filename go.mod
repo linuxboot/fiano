@@ -1,6 +1,6 @@
 module github.com/linuxboot/fiano
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/dustin/go-humanize v1.0.0
@@ -17,7 +17,7 @@ require (
 	github.com/ulikunitz/xz v0.5.14
 	github.com/xaionaro-go/bytesextra v0.0.0-20220103144954-846e454ddea9
 	github.com/xaionaro-go/gosrc v0.0.0-20201124181305-3fdf8476a735
-	golang.org/x/text v0.6.0
+	golang.org/x/text v0.39.0
 )
 
 require (
